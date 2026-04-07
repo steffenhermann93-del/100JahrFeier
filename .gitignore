@@ -1,0 +1,8 @@
+app/node_modules/
+app/dist/
+imported_source/
+imported_site/
+*.log
+.DS_Store
+Thumbs.db
+
